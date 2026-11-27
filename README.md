@@ -65,7 +65,7 @@ usage: cultiva-cli <configure | compile>
 Interactive setup wizard. It walks you through:
 
 1. **Server mode.** Choose between the official Cultiva servers (recommended;
-   needs an account on [proyectocultiva.org](https://www.proyectocultiva.org))
+   needs an account on [proyectocultiva.org](https://proyectocultiva.org))
    or standalone mode (expert). With the official servers you can register a new
    account or log in to an existing one. The session token is encrypted with
    `systemd-creds` and stored in `/etc/cultiva/jwt.cred`.
